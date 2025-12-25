@@ -28,7 +28,6 @@ if (isset($_POST['login'])) {
 
 ?>
 
-
 <?php include('layouts/header.php') ?>
 
 <!--Login-->
@@ -64,7 +63,7 @@ if (isset($_POST['login'])) {
                 <input type="password" placeholder="Password" id="password" name="password" class="form-control">
             </div>
             <div class="form-group">
-                <input type="submit" value="Login" name="login" class="btn" id="login">
+                <input type="submit" value="Login" name="login" class="btn-dark" id="login">
             </div>
             <div class="form-group">
                 <a id="register-url" class="btn-text" href="register.php">Don't have account? Register</a>
@@ -73,6 +72,8 @@ if (isset($_POST['login'])) {
     </div>
 
 </section>
+
+
 
 
 <?php include('layouts/footer.php') ?>

@@ -1,8 +1,23 @@
 <?php
+
+session_start();
+
+// Kiểm tra đăng nhập
+if (!isset($_SESSION['logged_in']) || $_SESSION['logged_in'] !== true) {
+    header("Location: login.php");
+    exit;
+}
+
+
+
+
+
+
+
 include('../admin/layouts/app.php');
 
 // Kết nối cơ sở dữ liệu với mysqli
-$conn = mysqli_connect('localhost', 'root', '1234', 'php_project');
+$conn = mysqli_connect('localhost', 'root', '', 'php_project');
 
 if (!$conn) {
     die("Connection failed: " . mysqli_connect_error());
